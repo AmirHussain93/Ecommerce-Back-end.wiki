@@ -2,7 +2,7 @@ Welcome to the Ecommerce-Back-end wiki!
 
 Ecommerce-Back-end is the backend of the shopping site named Fashionworld.
 
-Resources ===>
+Resources 
 ---------
 
 Frameworks -> 1.Hibernate
@@ -18,5 +18,6 @@ BootStrap
 Environment used is Eclpse and server is Apache tomcat Version 9.0 .
 
 Database
+--------
 
 H2
